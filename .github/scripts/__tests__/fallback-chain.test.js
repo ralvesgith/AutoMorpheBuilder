@@ -1,5 +1,29 @@
 // .github/scripts/__tests__/fallback-chain.test.js
+
 'use strict';
+
+jest.mock('../../../src/download/config', () => {
+  const actual = jest.requireActual('../../../src/download/config');
+
+  return {
+    ...actual,
+    loadConfig: jest.fn(() => {
+      const config = actual.loadConfig();
+
+      return {
+        ...config,
+        patch_repos: {
+          ...config.patch_repos,
+          'com.google.android.youtube': {
+            name: 'youtube',
+            apkmirror_path: 'google-inc/youtube',
+          },
+        },
+      };
+    }),
+  };
+});
+
 
 // Tests for parallelResolveSources and the high-level download()
 // fallback chain. Coverage is intentionally minimal — just the three
