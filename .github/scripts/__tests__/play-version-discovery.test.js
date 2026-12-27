@@ -1,4 +1,19 @@
 'use strict';
+
+jest.mock('../../../src/download/config', () => ({
+  ...jest.requireActual('../../../src/download/config'),
+  loadConfig: jest.fn(() => ({
+    preferred_arch: 'arm64-v8a',
+    patch_repos: {
+      'com.reddit.frontpage': {
+        name: 'reddit',
+        apkmirror_path: 'redditinc/reddit',
+      },
+    },
+    download_urls: {},
+  })),
+}));
+
 jest.mock('../apkmirror-browser', () => ({
   ...jest.requireActual('../apkmirror-browser'),
   openApkmirror: jest.fn(),
