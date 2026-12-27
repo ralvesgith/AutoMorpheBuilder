@@ -1,6 +1,6 @@
 {
   "MorpheApp/morphe-patches": {
-    "com.google.android.youtube": {
+    "app.morphe.android.youtube": {
       "AI channel filter": true,
       "Add to queue": true,
       "Ambient mode": true,
@@ -91,14 +91,14 @@
       "Miniplayer": true,
       "Mute button": true,
       "Navigation bar": true,
-      "Network proxy": true,
+      "Network proxy": false,
       "Niconico comments": true,
       "On-the-go player": true,
       "Open Shorts in regular player": true,
       "Open channel of live avatar": true,
       "Open links externally": true,
       "Open post images in fullscreen": true,
-      "Open shared links": true,
+      "Open shared links": false,
       "Open system share sheet": true,
       "Open videos fullscreen": true,
       "Override YouTube Music buttons": true,
@@ -141,7 +141,7 @@
       "Spoof app version": true,
       "Spoof device dimensions": true,
       "Spoof signature": false,
-      "Spoof video streams": false,
+      "Spoof video streams": true,
       "Swipe controls": true,
       "Theme": true,
       "Translate live chat": true,
@@ -154,7 +154,7 @@
       "Voice over translation": true,
       "Wide search bar": true
     },
-    "com.google.android.apps.youtube.music": {
+    "app.morphe.android.apps.youtube.music": {
       "A-B loop": true,
       "Android Auto": true,
       "Android Auto third-party apps": true,
@@ -201,9 +201,9 @@
       "MicroG support": true,
       "Miniplayer previous and next buttons": true,
       "Navigation bar": true,
-      "Network proxy": true,
+      "Network proxy": false,
       "No automatic mix": true,
-      "Open other music player links": true,
+      "Open other music player links": false,
       "Open system share sheet": true,
       "Override certificate pinning": false,
       "Pause when muted": true,
@@ -228,7 +228,7 @@
       "Shuffle only unplayed album tracks": true,
       "Skip silence": true,
       "Smart downloads": true,
-      "Smart loudness control": true,
+      "Smart loudness control": false,
       "SoundProof": true,
       "SponsorBlock": true,
       "Spoof app version": true,
