@@ -256,7 +256,7 @@ describe('CLI integration --check mode', () => {
       for (const app of payloads) {
         expect(app.url).toBe('https://github.com/example-owner/renamed-builder/releases');
         expect(app.author).toBe('example-owner');
-        expect(JSON.parse(app.additionalSettings).filterReleaseTitlesByRegEx).toBe(`^${config.patch_repos[app.id].name}`);
+        expect(JSON.parse(app.additionalSettings).filterReleaseTitlesByRegEx).toBe(`^${config.patch_repos[app.id].name}[ -]v[0-9]`);
       }
       expect(run('nxn94/AutoMorpheBuilder', '--check')).toContain('up to date');
       run('');
