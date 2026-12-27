@@ -1,16 +1,19 @@
+
 {
   "preferred_arch": "arm64-v8a",
   "auto_update_urls": true,
   "telegram_changelog": "full",
   "patch_repos": {
-    "com.google.android.youtube": {
+    "app.morphe.android.youtube": {
+      "source_package": "com.google.android.youtube",
       "name": "youtube",
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
       "apkmirror_path": "google-inc/youtube",
       "display_name": "YouTube"
     },
-    "com.google.android.apps.youtube.music": {
+    "app.morphe.android.apps.youtube.music": {
+      "source_package": "com.google.android.apps.youtube.music",
       "name": "ytmusic",
       "repo": "MorpheApp/morphe-patches",
       "branch": "main",
